@@ -1,5 +1,5 @@
 # Installation via SSH
-Is very simple the installation of TrackYourPenguin on a server via SSH, just follow this guide.
+It's very simple to installTrackYourPenguin on a server via SSH, just follow this guide.
 ## Requirements
 To install easily TrackYourPenguin on a server, using SSH conection you have to follow this steps:
 * A server which provides you SSH access(Any server, Cloud server recommended).
@@ -13,7 +13,7 @@ Open your terminal and write
 
 Where:
 
-`User`: The user of your server.
+`User`: The user of your server (or your PC user).
 
 `127.0.0.1`: The IP of your server.
 
@@ -21,15 +21,29 @@ Where:
 
 ### Make a directory where TrackYourPenguin is going to go(UNIX)
 
-    sudo mkdir /var/www/TrackYourPenguin
+    sudo mkdir /var/www/
 
-### Access the folder
+Where:
+`/var/www/` is the root directory of your server.
 
-    cd /var/www/TrackYourPenguin
+### Access to the folder
 
-### Download the latest version of TrackYourPenguin on your folder
+    cd /var/www/
 
-    curl https://github.com/Zerquix18/TrackYourPenguin/archive/1.1.zip .
+### Download the latest version of TrackYourPenguin on your folder and unzip it
+
+    wget https://github.com/Zerquix18/TrackYourPenguin/archive/1.1.zip
+
+    unzip 1.1.zip
+
+Where:
+`1.1` is the version of TrackYourPenguin that you want.
+
+### Rename the folder
+
+You can also rename the folder to access easier to it.
+
+    mv TrackYourPenguin* typ/
 
 ### Configure TrackYourPenguin
 
